@@ -14,7 +14,7 @@ authRouter.post("/register", async (req, res, next) => {
 
         res.status(201).json({
             success: true,
-            message: "Registration successful. Please logini to continue."
+            message: "Registration successful. Please login to continue."
         });
     } catch (error) {
         next(error);
